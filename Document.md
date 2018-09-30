@@ -213,8 +213,7 @@ Resultaat:\
 \
 **Traceability matrix**
 
-|////////|
-|1|
-|1|
-|1|
-|1|
+/
+/
+
+**
