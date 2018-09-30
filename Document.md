@@ -213,6 +213,4 @@ Resultaat:\
 \
 **Traceability matrix**
 
-![](https://puu.sh/BDwZC.png)
-
-**
+![](https://puu.sh/BDx7A.png)
