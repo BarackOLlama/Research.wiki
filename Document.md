@@ -1,6 +1,5 @@
 **Product Use Case Diagram**
 
-![(C:\Users\darju\Downloads\Functioneel Ontwerp\images)]
 ![](https://puu.sh/BDwSd.jpg)
 
 \
