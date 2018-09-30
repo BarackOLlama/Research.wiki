@@ -221,46 +221,46 @@ Resultaat:\
 
 ## **Navigatie model**
 
-Voor het hoofd navigatiemodel is Hub & Spoke gekozen. Er moet altijd een mogelijkheid zijn om terug naar het hoofdscherm te kunnen waar alle opties beschikbaar zijn, en de meeste acties binnen het product staan los van elkaar. Binnen dit navigatiemodel wordt ook voor bepaalde stappen het stepwise-model geïmplementeerd voor een gestroomlijnd proces. Dit wordt ook binnen de wireframes aangegeven.\
+Voor het hoofd navigatiemodel is Hub & Spoke gekozen. Er moet altijd een mogelijkheid zijn om terug naar het hoofdscherm te kunnen waar alle opties beschikbaar zijn, en de meeste acties binnen het product staan los van elkaar. Binnen dit navigatiemodel wordt ook voor bepaalde stappen het stepwise-model geïmplementeerd voor een gestroomlijnd proces. Dit wordt ook binnen de wireframes aangegeven.
 
-**Hub & Spoke**\
+**Hub & Spoke**
 
 ![](https://puu.sh/BDz46.jpg)
 
-**Stepwise**\
+**Stepwise**
 
 ![](https://puu.sh/BDz4P.jpg)
 
 ## **Wireframes**
 
-Voor de verduidelijking zijn er schetsen gerealiseerd, deze zullen worden aangehouden bij het realiseren van de applicatie. \
+Voor de verduidelijking zijn er schetsen gerealiseerd, deze zullen worden aangehouden bij het realiseren van de applicatie. 
 
 
-**Klant aanmaken of wijzigen**\
+**Klant aanmaken of wijzigen**
 
 ![](https://puu.sh/BDz6k.jpg)
 
-**Vragenlijst invullen**\
+**Vragenlijst invullen**
 
 ![](https://puu.sh/BDz7h.jpg)
 
-**Lijst met inspecties**\
+**Lijst met inspecties**
 
 ![](https://puu.sh/BDz8F.jpg)
 
-**Inspectie inplannen of aanpassen**\
+**Inspectie inplannen of aanpassen**
 
 ![](http://puu.sh/BDza9.jpg)
 
-**Vragenlijst opstellen of wijzigen**\
+**Vragenlijst opstellen of wijzigen**
 
 ![](https://puu.sh/BDzgb.jpg)
 
-**Klant zoeken**\
+**Klant zoeken**
 
 ![](https://puu.sh/BDzhu.png)
 
-**Rapportages verwerken**\
+**Rapportages verwerken**
 
 ![](https://puu.sh/BDzj9.jpg)
 
@@ -277,7 +277,8 @@ Vervolgens zijn er de drie administratieve systemen bepaald die het meest overee
 ![](https://puu.sh/BDznI.jpg)
 
 Alle drie de softwarepakketten kunnen de vragenlijst niet bijhouden, maar dekken wel een groot aantal criteria, waardoor ze alsnog heel bruikbaar kunnen zijn.
-\
+
+
 **1. Oracle:**
 De software kan het klantregister bijhouden, rapporten aanmaken en daarbij roosters plannen met een uitbreiding. Daarnaast kan met dit systeem ook de BTW automatisch berekend worden. Een nadeel is dat het product wel prijzig is en dat er cursussen nodig zijn om het product efficiënt te gebruiken.
 
@@ -289,13 +290,13 @@ Bij dit product kan er eerst een trial genomen worden om zo in te schatten of he
 
 **Alternatieve oplossing:**
 Omdat alle gekozen administratieve systemen geen mogelijkheid hebben om de vragenlijst bij te houden is het optioneel om de gegevens in excel op te slaan. Dit zou ook als oplossing kunnen dienen voor het plannen van roosters.
-\
+
 
 **Conclusie:**
 Uit dit onderzoek blijkt dat Exact Online de meeste behoeften van Festispec kan dekken wanneer de alternatieve oplossing toegepast wordt. In combinatie met Excel kan Exact Online de vragenlijst bijhouden, de klant register bijhouden, Rapportages aanmaken en de roosters plannen met een uitbreiding. 
 
 Gekko zou aangeraden worden mits het een roosterplanner had, Excel zou dit probleem ook kunnen oplossen, maar het centraliseren van de taken is efficiënter. Oracle was een goed alternatief met als enige nadeel dat het meer kost dan Exact Online.
-\
+
 
 _De keuze voor elk criterium is als volgt:_
 
