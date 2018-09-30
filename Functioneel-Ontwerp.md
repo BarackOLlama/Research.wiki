@@ -217,9 +217,7 @@ Resultaat:\
 
 ## **Requirements**
 
-\
-
-\
+![](https://puu.sh/BDz2U.jpg)
 
 ## **Navigatie model**
 
@@ -227,14 +225,11 @@ Voor het hoofd navigatiemodel is Hub & Spoke gekozen. Er moet altijd een mogelij
 
 **Hub & Spoke**\
 
-
-\
+![](https://puu.sh/BDz46.jpg)
 
 **Stepwise**\
 
-
-\
-\
+![](https://puu.sh/BDz4P.jpg)
 
 ## **Wireframes**
 
@@ -243,32 +238,31 @@ Voor de verduidelijking zijn er schetsen gerealiseerd, deze zullen worden aangeh
 
 **Klant aanmaken of wijzigen**\
 
-\
+![](https://puu.sh/BDz6k.jpg)
 
 **Vragenlijst invullen**\
 
-\
+![](https://puu.sh/BDz7h.jpg)
 
 **Lijst met inspecties**\
 
-\
+![](https://puu.sh/BDz8F.jpg)
 
 **Inspectie inplannen of aanpassen**\
 
-\
+![](http://puu.sh/BDza9.jpg)
 
 **Vragenlijst opstellen of wijzigen**\
 
-\
+![](https://puu.sh/BDzgb.jpg)
 
 **Klant zoeken**\
 
-\
+![](https://puu.sh/BDzhu.png)
 
 **Rapportages verwerken**\
 
-\
-\
+![](https://puu.sh/BDzj9.jpg)
 
 ## **Onderzoek**
 
@@ -276,11 +270,11 @@ In dit onderzoek worden een tiental softwarepakketten vergeleken met de functies
 
 De pakketten geven we eerst weer in een longlist onder een set van criteria. Bij het kiezen van de criteria proberen wij de grootste problemen van Festispec te tackelen en daarbij de belangen van Festispec mee te nemen. 
 
-\
+![](puu.sh/BDzmR.jpg)
 
 Vervolgens zijn er de drie administratieve systemen bepaald die het meest overeenkomen met de belangen van de te ontwikkelen Festispec applicatie. De toelichting volgt daarna.
 
-\
+![](puu.sh/BDznI.jpg)
 
 Alle drie de softwarepakketten kunnen de vragenlijst niet bijhouden, maar dekken wel een groot aantal criteria, waardoor ze alsnog heel bruikbaar kunnen zijn.
 \
