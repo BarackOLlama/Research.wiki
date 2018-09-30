@@ -218,6 +218,7 @@ Resultaat:\
 **Requirements**
 
 /
+[![Image from Gyazo](https://i.gyazo.com/2d29a39fc745268b56ea7239c7018380.png)](https://gyazo.com/2d29a39fc745268b56ea7239c7018380)
 /
 
 **Navigatie model**
