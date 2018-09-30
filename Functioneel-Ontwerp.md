@@ -270,11 +270,11 @@ In dit onderzoek worden een tiental softwarepakketten vergeleken met de functies
 
 De pakketten geven we eerst weer in een longlist onder een set van criteria. Bij het kiezen van de criteria proberen wij de grootste problemen van Festispec te tackelen en daarbij de belangen van Festispec mee te nemen. 
 
-![](puu.sh/BDzmR.jpg)
+![](https://puu.sh/BDzmR.jpg)
 
 Vervolgens zijn er de drie administratieve systemen bepaald die het meest overeenkomen met de belangen van de te ontwikkelen Festispec applicatie. De toelichting volgt daarna.
 
-![](puu.sh/BDznI.jpg)
+![](https://puu.sh/BDznI.jpg)
 
 Alle drie de softwarepakketten kunnen de vragenlijst niet bijhouden, maar dekken wel een groot aantal criteria, waardoor ze alsnog heel bruikbaar kunnen zijn.
 \
