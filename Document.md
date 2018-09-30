@@ -61,11 +61,11 @@ Stapsgewijze beschrijving (scenario):\
 4.2 De medewerkers stellen vast wat de inspectie moet inhouden buiten de wensen van de klant.\
 4.3 De medewerkers stellen een vragenlijst op.\
 4.4 De medewerkers slaan de vragenlijst op.\
-4.5 Het systeem stelt de vragenlijst beschikbaar voor inspecteurs.
+4.5 Het systeem stelt de vragenlijst beschikbaar voor inspecteurs.\
 \
 Resultaat:\
-	De vragenlijst is beschikbaar
-
+	De vragenlijst is beschikbaar\
+\
 BUC nr: 2\
 PUC nr: 5\
 PUC naam: Beschikbaarheid inspecteur controleren\
@@ -89,11 +89,11 @@ Actor: Sales- of operationele medewerker\
 Stapsgewijze beschrijving (scenario): \
 6.1 De medewerker voert gegevens in van de inspectie.\
 6.2 De medewerker zoekt beschikbare inspecteur.\
-6.3 De medewerker plant inspecteur in.
+6.3 De medewerker plant inspecteur in.\
 \
 Resultaat:\
-Inspectie is gepland
-
+Inspectie is gepland\
+\
 BUC nr: 2\
 PUC nr: 7\
 PUC naam: Vragenlijst ophalen\
@@ -117,11 +117,11 @@ Actor: Sales- of operationele medewerker\
 Stapsgewijze beschrijving (scenario):\
 8.1 De medewerker opent de vragenlijst.\
 8.2 De medewerker bewerkt de vragenlijst.\
-8.3 De medewerker bevestigt de vragenlijst.
+8.3 De medewerker bevestigt de vragenlijst.\
 \
 Resultaat:\
-Vragenlijst is gewijzigd
-
+Vragenlijst is gewijzigd\
+\
 BUC nr: 2\
 PUC nr: 9\
 PUC naam: Vragenlijst invullen\
@@ -211,3 +211,10 @@ Resultaat:\
 	Het systeem bevat de gewijzigde gegevens over de klant
 
 \
+**Traceability matrix**
+
+|////////|
+|1|
+|1|
+|1|
+|1|
