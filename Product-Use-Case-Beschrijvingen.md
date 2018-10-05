@@ -1,8 +1,6 @@
-## **Product use case beschrijvingen**
-
-BUC nr: 1\
+## PUC naam: Klant aanmaken\
 PUC nr: 1\
-PUC naam: Klant aanmaken\
+BUC nr: 1\
 Trigger: Klantgegevens\
 Preconditie: Klant bestaat nog niet in het systeem\
 Actor: Sales medewerker\
@@ -14,9 +12,9 @@ Stapsgewijze beschrijving (scenario):\
 Resultaat:\
 	Een nieuwe klant is aangemaakt in het systeem
 
-BUC nr: 1\
+## PUC naam: Plan opstellen\
 PUC nr: 2\
-PUC naam: Plan opstellen\
+BUC nr: 1\
 Trigger: Klant-, locatie- en datumgegevens\
 Preconditie:\
 Actor: Sales medewerker\
@@ -31,9 +29,9 @@ Stapsgewijze beschrijving (scenario):\
 Resultaat:\
 Inspectie bestaat in het systeem en wacht op bevestiging van de klant
 
-BUC nr: 2\
+## PUC naam: Klantgegevens opzoeken\
 PUC nr: 3\
-PUC naam: Klantgegevens opzoeken\
+BUC nr: 2\
 Trigger: Klantnummer\
 Preconditie: Klant bestaat in het systeem\
 Actor: (Sales- of operationele medewerker)\
@@ -44,10 +42,9 @@ Stapsgewijze beschrijving (scenario):\
 Resultaat:\
 	Klantgegevens zijn beschikbaar
 
-
-BUC nr: 2 \
+## PUC naam: Vragenlijst opstellen\
 PUC nr: 4\
-PUC naam: Vragenlijst opstellen\
+BUC nr: 2 \
 Trigger: Offerte, Inspectiegegevens\
 Preconditie: Klant heeft bevestigd met de inspectie door te willen gaan\
 Actor: Sales- en operationele medewerker\
@@ -61,9 +58,9 @@ Stapsgewijze beschrijving (scenario):\
 Resultaat:\
 	De vragenlijst is beschikbaar\
 \
-BUC nr: 2\
+## PUC naam: Beschikbaarheid inspecteur controleren\
 PUC nr: 5\
-PUC naam: Beschikbaarheid inspecteur controleren\
+BUC nr: 2\
 Trigger: Aanvraag voor inspectie\
 Preconditie: Er zijn inspecteurs in het bedrijf\
 Actor: Sales- of operationele medewerker\
@@ -75,9 +72,9 @@ Stapsgewijze beschrijving (scenario):\
 Resultaat:\
 Een lijst van beschikbare tijden/datums op het scherm zichtbaar van inspecteurs
 
-BUC nr: 2\
+## PUC naam: Inspectie inplannen \
 PUC nr: 6\
-PUC naam: Inspectie inplannen \
+BUC nr: 2\
 Trigger:  Inspectiegegevens\
 Precondities: Inspectie is bevestigd, één of meerdere inspecteurs beschikbaar\
 Actor: Sales- of operationele medewerker\
@@ -89,9 +86,9 @@ Stapsgewijze beschrijving (scenario): \
 Resultaat:\
 Inspectie is gepland\
 \
-BUC nr: 2\
+## PUC naam: Vragenlijst ophalen\
 PUC nr: 7\
-PUC naam: Vragenlijst ophalen\
+BUC nr: 2\
 Trigger: Klantnummer\
 Preconditie: Vragenlijst is aanwezig\
 Actor: Inspecteur\
@@ -103,9 +100,9 @@ Stapsgewijze beschrijving (scenario):\
 Resultaat:\
 De vragenlijst is te zien
 
-BUC nr: 2\
+## PUC naam: Vragenlijst wijzigen\
 PUC nr: 8\
-PUC naam: Vragenlijst wijzigen\
+BUC nr: 2\
 Trigger: Wijziging voor vragenlijst\
 Preconditie: Vragenlijst bestaat\
 Actor: Sales- of operationele medewerker\
@@ -117,9 +114,9 @@ Stapsgewijze beschrijving (scenario):\
 Resultaat:\
 Vragenlijst is gewijzigd\
 \
-BUC nr: 2\
+## PUC naam: Vragenlijst invullen\
 PUC nr: 9\
-PUC naam: Vragenlijst invullen\
+BUC nr: 2\
 Trigger: Vragenlijst / antwoorden\
 Precondities: Evenement is bezig, Inspecteur kan inloggen, Inspecteur is gepland voor dit evenement.\
 Actor: Inspecteur\
@@ -133,9 +130,9 @@ Stapsgewijze beschrijving (scenario):\
 Resultaat:\
 Vragenlijst is ingevuld en opgeslagen
 
-BUC nr: 2\
+## PUC naam: Rapportages verwerken\
 PUC nr: 10\
-PUC naam: Rapportages verwerken\
+BUC nr: 2\
 Trigger: Ingevulde vragenlijst(en)\
 Precondities: Vragenlijsten zijn correct ingevuld\
 Actor: Operationeel medewerker\
@@ -147,9 +144,9 @@ Stapsgewijze beschrijving (scenario):\
 Resultaat:\
 Rapportage is opgeslagen
 
-BUC nr: 3 \
+## PUC naam: Sollicitant informeren\
 PUC nr: 11\
-PUC naam: Sollicitant informeren\
+BUC nr: 3 \
 Trigger: Goedgekeurde sollicitatie\
 Preconditie: \
 Actor:  Manager\
@@ -160,9 +157,9 @@ Stapsgewijze beschrijving (scenario):\
 Resultaat:\
 Bevestiging is doorgegeven
 
-BUC nr: 4\
+## PUC naam: Bedrijfsdata compileren\
 PUC nr: 12\
-PUC naam: Bedrijfsdata compileren\
+BUC nr: 4\
 Trigger: Kwartaal tijdstip is voorbij\
 Preconditie: De data is niet corrupt\
 Actor: Manager\
@@ -174,9 +171,9 @@ Stapsgewijze beschrijving (scenario):\
 Resultaat:\
 Het systeem heeft de bedrijfsdata is gecompileerd
 
-BUC nr: 6\
+## PUC naam: Inspectie annuleren\
 PUC nr: 13\
-PUC naam: Inspectie annuleren\
+BUC nr: 6\
 Trigger: Inspectie-informatie\
 Preconditie: Inspecteur is toegewezen aan een inspectie\
 Actor: Operationeel medewerker\
@@ -192,8 +189,8 @@ Stapsgewijze beschrijving (scenario):\
 Resultaat:\
 Verzoek tot inspectie is ingetrokken
 
+## PUC naam: Klantgegevens wijzigen\
 PUC nr: 14\
-PUC naam: Klantgegevens wijzigen\
 Trigger: Nieuwe klantgegevens\
 Preconditie: Informatie over de klant is veranderd of was incorrect ingevoerd\
 Actor: Sales medewerker\
