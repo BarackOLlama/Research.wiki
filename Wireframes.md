@@ -1,5 +1,3 @@
-**Wireframes**
-
 Voor de verduidelijking zijn er schetsen gerealiseerd, deze zullen worden aangehouden bij het realiseren van de applicatie. 
 
 
