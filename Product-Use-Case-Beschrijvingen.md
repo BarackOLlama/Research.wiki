@@ -12,6 +12,7 @@ Stapsgewijze beschrijving (scenario):\
 Resultaat:\
 	Een nieuwe klant is aangemaakt in het systeem
 
+
 ## Plan opstellen
 PUC nr: 2\
 BUC nr: 1\
@@ -29,6 +30,7 @@ Stapsgewijze beschrijving (scenario):\
 Resultaat:\
 Inspectie bestaat in het systeem en wacht op bevestiging van de klant
 
+
 ## Klantgegevens opzoeken
 PUC nr: 3\
 BUC nr: 2\
@@ -42,6 +44,7 @@ Stapsgewijze beschrijving (scenario):\
 Resultaat:\
 	Klantgegevens zijn beschikbaar
 
+
 ## Vragenlijst opstellen
 PUC nr: 4\
 BUC nr: 2 \
@@ -54,10 +57,11 @@ Stapsgewijze beschrijving (scenario):\
 4.3 De medewerkers stellen een vragenlijst op.\
 4.4 De medewerkers slaan de vragenlijst op.\
 4.5 Het systeem stelt de vragenlijst beschikbaar voor inspecteurs.\
-\
+
 Resultaat:\
 	De vragenlijst is beschikbaar\
-\
+
+
 ## Beschikbaarheid inspecteur controleren
 PUC nr: 5\
 BUC nr: 2\
@@ -72,6 +76,7 @@ Stapsgewijze beschrijving (scenario):\
 Resultaat:\
 Een lijst van beschikbare tijden/datums op het scherm zichtbaar van inspecteurs
 
+
 ## Inspectie inplannen
 PUC nr: 6\
 BUC nr: 2\
@@ -82,10 +87,11 @@ Stapsgewijze beschrijving (scenario): \
 6.1 De medewerker voert gegevens in van de inspectie.\
 6.2 De medewerker zoekt beschikbare inspecteur.\
 6.3 De medewerker plant inspecteur in.\
-\
+
 Resultaat:\
 Inspectie is gepland\
-\
+
+
 ## Vragenlijst ophalen
 PUC nr: 7\
 BUC nr: 2\
@@ -100,6 +106,7 @@ Stapsgewijze beschrijving (scenario):\
 Resultaat:\
 De vragenlijst is te zien
 
+
 ## Vragenlijst wijzigen
 PUC nr: 8\
 BUC nr: 2\
@@ -110,10 +117,11 @@ Stapsgewijze beschrijving (scenario):\
 8.1 De medewerker opent de vragenlijst.\
 8.2 De medewerker bewerkt de vragenlijst.\
 8.3 De medewerker bevestigt de vragenlijst.\
-\
+
 Resultaat:\
 Vragenlijst is gewijzigd\
-\
+
+
 ## Vragenlijst invullen
 PUC nr: 9\
 BUC nr: 2\
@@ -130,6 +138,7 @@ Stapsgewijze beschrijving (scenario):\
 Resultaat:\
 Vragenlijst is ingevuld en opgeslagen
 
+
 ## Rapportages verwerken
 PUC nr: 10\
 BUC nr: 2\
@@ -142,7 +151,8 @@ Stapsgewijze beschrijving (scenario):\
 10.3 Het product verwerkt de gegevens voor de rapportage.
 
 Resultaat:\
-Rapportage is opgeslagen
+Rapportage is opgeslagen
+
 
 ## Sollicitant informeren
 PUC nr: 11\
@@ -157,6 +167,7 @@ Stapsgewijze beschrijving (scenario):\
 Resultaat:\
 Bevestiging is doorgegeven
 
+
 ## Bedrijfsdata compileren
 PUC nr: 12\
 BUC nr: 4\
@@ -169,7 +180,8 @@ Stapsgewijze beschrijving (scenario):\
 	12.3 De manager start het systeem voor data compilatie. 
 
 Resultaat:\
-Het systeem heeft de bedrijfsdata is gecompileerd
+Het systeem heeft de bedrijfsdata is gecompileerd
+
 
 ## Inspectie annuleren
 PUC nr: 13\
@@ -188,6 +200,7 @@ Stapsgewijze beschrijving (scenario):\
  
 Resultaat:\
 Verzoek tot inspectie is ingetrokken
+
 
 ## Klantgegevens wijzigen
 PUC nr: 14\
