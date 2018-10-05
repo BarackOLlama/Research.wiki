@@ -1,4 +1,4 @@
-## PUC naam: Klant aanmaken\
+## PUC naam: Klant aanmaken
 PUC nr: 1\
 BUC nr: 1\
 Trigger: Klantgegevens\
@@ -12,7 +12,7 @@ Stapsgewijze beschrijving (scenario):\
 Resultaat:\
 	Een nieuwe klant is aangemaakt in het systeem
 
-## PUC naam: Plan opstellen\
+## PUC naam: Plan opstellen
 PUC nr: 2\
 BUC nr: 1\
 Trigger: Klant-, locatie- en datumgegevens\
@@ -29,7 +29,7 @@ Stapsgewijze beschrijving (scenario):\
 Resultaat:\
 Inspectie bestaat in het systeem en wacht op bevestiging van de klant
 
-## PUC naam: Klantgegevens opzoeken\
+## PUC naam: Klantgegevens opzoeken
 PUC nr: 3\
 BUC nr: 2\
 Trigger: Klantnummer\
@@ -42,7 +42,7 @@ Stapsgewijze beschrijving (scenario):\
 Resultaat:\
 	Klantgegevens zijn beschikbaar
 
-## PUC naam: Vragenlijst opstellen\
+## PUC naam: Vragenlijst opstellen
 PUC nr: 4\
 BUC nr: 2 \
 Trigger: Offerte, Inspectiegegevens\
@@ -58,7 +58,7 @@ Stapsgewijze beschrijving (scenario):\
 Resultaat:\
 	De vragenlijst is beschikbaar\
 \
-## PUC naam: Beschikbaarheid inspecteur controleren\
+## PUC naam: Beschikbaarheid inspecteur controleren
 PUC nr: 5\
 BUC nr: 2\
 Trigger: Aanvraag voor inspectie\
@@ -72,7 +72,7 @@ Stapsgewijze beschrijving (scenario):\
 Resultaat:\
 Een lijst van beschikbare tijden/datums op het scherm zichtbaar van inspecteurs
 
-## PUC naam: Inspectie inplannen \
+## PUC naam: Inspectie inplannen
 PUC nr: 6\
 BUC nr: 2\
 Trigger:  Inspectiegegevens\
@@ -86,7 +86,7 @@ Stapsgewijze beschrijving (scenario): \
 Resultaat:\
 Inspectie is gepland\
 \
-## PUC naam: Vragenlijst ophalen\
+## PUC naam: Vragenlijst ophalen
 PUC nr: 7\
 BUC nr: 2\
 Trigger: Klantnummer\
@@ -100,7 +100,7 @@ Stapsgewijze beschrijving (scenario):\
 Resultaat:\
 De vragenlijst is te zien
 
-## PUC naam: Vragenlijst wijzigen\
+## PUC naam: Vragenlijst wijzigen
 PUC nr: 8\
 BUC nr: 2\
 Trigger: Wijziging voor vragenlijst\
@@ -114,7 +114,7 @@ Stapsgewijze beschrijving (scenario):\
 Resultaat:\
 Vragenlijst is gewijzigd\
 \
-## PUC naam: Vragenlijst invullen\
+## PUC naam: Vragenlijst invullen
 PUC nr: 9\
 BUC nr: 2\
 Trigger: Vragenlijst / antwoorden\
@@ -130,7 +130,7 @@ Stapsgewijze beschrijving (scenario):\
 Resultaat:\
 Vragenlijst is ingevuld en opgeslagen
 
-## PUC naam: Rapportages verwerken\
+## PUC naam: Rapportages verwerken
 PUC nr: 10\
 BUC nr: 2\
 Trigger: Ingevulde vragenlijst(en)\
@@ -144,7 +144,7 @@ Stapsgewijze beschrijving (scenario):\
 Resultaat:\
 Rapportage is opgeslagen
 
-## PUC naam: Sollicitant informeren\
+## PUC naam: Sollicitant informeren
 PUC nr: 11\
 BUC nr: 3 \
 Trigger: Goedgekeurde sollicitatie\
@@ -157,7 +157,7 @@ Stapsgewijze beschrijving (scenario):\
 Resultaat:\
 Bevestiging is doorgegeven
 
-## PUC naam: Bedrijfsdata compileren\
+## PUC naam: Bedrijfsdata compileren
 PUC nr: 12\
 BUC nr: 4\
 Trigger: Kwartaal tijdstip is voorbij\
@@ -171,7 +171,7 @@ Stapsgewijze beschrijving (scenario):\
 Resultaat:\
 Het systeem heeft de bedrijfsdata is gecompileerd
 
-## PUC naam: Inspectie annuleren\
+## PUC naam: Inspectie annuleren
 PUC nr: 13\
 BUC nr: 6\
 Trigger: Inspectie-informatie\
@@ -189,7 +189,7 @@ Stapsgewijze beschrijving (scenario):\
 Resultaat:\
 Verzoek tot inspectie is ingetrokken
 
-## PUC naam: Klantgegevens wijzigen\
+## PUC naam: Klantgegevens wijzigen
 PUC nr: 14\
 Trigger: Nieuwe klantgegevens\
 Preconditie: Informatie over de klant is veranderd of was incorrect ingevoerd\
