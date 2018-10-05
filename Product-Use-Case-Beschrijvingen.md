@@ -1,4 +1,4 @@
-## Klant aanmaken
+### Klant aanmaken
 PUC nr: 1\
 BUC nr: 1\
 Trigger: Klantgegevens\
@@ -13,7 +13,7 @@ Resultaat:\
 	Een nieuwe klant is aangemaakt in het systeem
 
 
-## Plan opstellen
+### Plan opstellen
 PUC nr: 2\
 BUC nr: 1\
 Trigger: Klant-, locatie- en datumgegevens\
@@ -31,7 +31,7 @@ Resultaat:\
 Inspectie bestaat in het systeem en wacht op bevestiging van de klant
 
 
-## Klantgegevens opzoeken
+### Klantgegevens opzoeken
 PUC nr: 3\
 BUC nr: 2\
 Trigger: Klantnummer\
@@ -45,7 +45,7 @@ Resultaat:\
 	Klantgegevens zijn beschikbaar
 
 
-## Vragenlijst opstellen
+### Vragenlijst opstellen
 PUC nr: 4\
 BUC nr: 2 \
 Trigger: Offerte, Inspectiegegevens\
@@ -62,7 +62,7 @@ Resultaat:\
 	De vragenlijst is beschikbaar
 
 
-## Beschikbaarheid inspecteur controleren
+### Beschikbaarheid inspecteur controleren
 PUC nr: 5\
 BUC nr: 2\
 Trigger: Aanvraag voor inspectie\
@@ -77,7 +77,7 @@ Resultaat:\
 Een lijst van beschikbare tijden/datums op het scherm zichtbaar van inspecteurs
 
 
-## Inspectie inplannen
+### Inspectie inplannen
 PUC nr: 6\
 BUC nr: 2\
 Trigger:  Inspectiegegevens\
@@ -92,7 +92,7 @@ Resultaat:\
 Inspectie is gepland
 
 
-## Vragenlijst ophalen
+### Vragenlijst ophalen
 PUC nr: 7\
 BUC nr: 2\
 Trigger: Klantnummer\
@@ -107,7 +107,7 @@ Resultaat:\
 De vragenlijst is te zien
 
 
-## Vragenlijst wijzigen
+### Vragenlijst wijzigen
 PUC nr: 8\
 BUC nr: 2\
 Trigger: Wijziging voor vragenlijst\
@@ -122,7 +122,7 @@ Resultaat:\
 Vragenlijst is gewijzigd
 
 
-## Vragenlijst invullen
+### Vragenlijst invullen
 PUC nr: 9\
 BUC nr: 2\
 Trigger: Vragenlijst / antwoorden\
@@ -139,7 +139,7 @@ Resultaat:\
 Vragenlijst is ingevuld en opgeslagen
 
 
-## Rapportages verwerken
+### Rapportages verwerken
 PUC nr: 10\
 BUC nr: 2\
 Trigger: Ingevulde vragenlijst(en)\
@@ -154,7 +154,7 @@ Resultaat:\
 Rapportage is opgeslagen
 
 
-## Sollicitant informeren
+### Sollicitant informeren
 PUC nr: 11\
 BUC nr: 3 \
 Trigger: Goedgekeurde sollicitatie\
@@ -168,7 +168,7 @@ Resultaat:\
 Bevestiging is doorgegeven
 
 
-## Bedrijfsdata compileren
+### Bedrijfsdata compileren
 PUC nr: 12\
 BUC nr: 4\
 Trigger: Kwartaal tijdstip is voorbij\
@@ -183,7 +183,7 @@ Resultaat:\
 Het systeem heeft de bedrijfsdata is gecompileerd
 
 
-## Inspectie annuleren
+### Inspectie annuleren
 PUC nr: 13\
 BUC nr: 6\
 Trigger: Inspectie-informatie\
@@ -202,7 +202,7 @@ Resultaat:\
 Verzoek tot inspectie is ingetrokken
 
 
-## Klantgegevens wijzigen
+### Klantgegevens wijzigen
 PUC nr: 14\
 Trigger: Nieuwe klantgegevens\
 Preconditie: Informatie over de klant is veranderd of was incorrect ingevoerd\
@@ -216,7 +216,9 @@ Resultaat:\
 	Het systeem bevat de gewijzigde gegevens over de klant
 
 
-## **Traceability matrix**
+***
+
+### **Traceability matrix**
 
 ![](https://puu.sh/BDx7A.png)
 
