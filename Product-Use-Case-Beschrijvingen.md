@@ -1,4 +1,4 @@
-###[Klant aanmaken](https://github.com/BarackOLlama/Festispec-App/issues/1)\
+### Klant aanmaken
 PUC nr: 1\
 BUC nr: 1\
 Trigger: Klantgegevens\
@@ -10,7 +10,8 @@ Stapsgewijze beschrijving (scenario):\
 	1.3 De medewerker slaat de klant op.
 
 Resultaat:\
-	Een nieuwe klant is aangemaakt in het systeem
+	Een nieuwe klant is aangemaakt in het systeem\
+Issue: [Link](https://github.com/BarackOLlama/Festispec-App/issues/1#issue-367106489)
 
 
 ### Plan opstellen
