@@ -56,10 +56,10 @@ Stapsgewijze beschrijving (scenario):\
 4.2 De medewerkers stellen vast wat de inspectie moet inhouden buiten de wensen van de klant.\
 4.3 De medewerkers stellen een vragenlijst op.\
 4.4 De medewerkers slaan de vragenlijst op.\
-4.5 Het systeem stelt de vragenlijst beschikbaar voor inspecteurs.\
+4.5 Het systeem stelt de vragenlijst beschikbaar voor inspecteurs.
 
 Resultaat:\
-	De vragenlijst is beschikbaar\
+	De vragenlijst is beschikbaar
 
 
 ## Beschikbaarheid inspecteur controleren
@@ -86,10 +86,10 @@ Actor: Sales- of operationele medewerker\
 Stapsgewijze beschrijving (scenario): \
 6.1 De medewerker voert gegevens in van de inspectie.\
 6.2 De medewerker zoekt beschikbare inspecteur.\
-6.3 De medewerker plant inspecteur in.\
+6.3 De medewerker plant inspecteur in.
 
 Resultaat:\
-Inspectie is gepland\
+Inspectie is gepland
 
 
 ## Vragenlijst ophalen
@@ -116,10 +116,10 @@ Actor: Sales- of operationele medewerker\
 Stapsgewijze beschrijving (scenario):\
 8.1 De medewerker opent de vragenlijst.\
 8.2 De medewerker bewerkt de vragenlijst.\
-8.3 De medewerker bevestigt de vragenlijst.\
+8.3 De medewerker bevestigt de vragenlijst.
 
 Resultaat:\
-Vragenlijst is gewijzigd\
+Vragenlijst is gewijzigd
 
 
 ## Vragenlijst invullen
