@@ -280,7 +280,6 @@ Benoem hier de geüploade foto’s:
 * Aantal ingezette inspecteurs
 * Aantal niet-ingezette inspecteurs
 * Verschil tussen meest- en minst-ingezette inspecteur
-* Aantal wijzigingen gesuggereerd in relatie tot aantal vragen per inspectie
 * Aantal gewijzigde vragenlijsten
 * Aantal afgelegde kilometers van inspecteurs
 
