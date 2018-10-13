@@ -303,6 +303,29 @@ Benoem hier de geüploade foto’s:
 * Aantal gewijzigde vragenlijsten
 * Aantal afgelegde kilometers van inspecteurs
 
+
+***
+
+
+**Titel:** Contactpersoongegevens wijzigen \
+**Beschrijving:** probeer de contactgegevens te wijzigen met de volgende stappen \
+**Stappenplan:**
+* 1
+* 2
+* 3
+* 4
+* 5
+
+**Verwachte resultaat:** Contactgegevens zijn gewijzigd \
+**Testdata:**
+* x
+* x
+* x
+* x
+
+
+***
+
 ## Technische Tests
 Het is in dit stadium van het project nog niet mogelijk om volledige technische tests te schrijven, dus hier wordt alleen beschreven wat er getest gaat worden en hoe. Deze tests stellen vast dat de structuur van het product goed werkt en de code goed met gebruikersinput omgaat.
 
