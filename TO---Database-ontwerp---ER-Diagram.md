@@ -36,10 +36,10 @@ Inspectie zoeken:
 * Inspectie → datum (Veld)
 ***
 Inspecteur wijzigen:
-* Alle velden van Inspectie (Tabel)
+* Alle velden waarvan de gegevens anders horen te zijn van Inspecteur (Tabel)
 ***
 Inspecteur toevoegen:
-* Alle velden van Inspectie (Tabel)
+* Alle velden van Inspecteur (Tabel)
 ***
 Beschikbaarheid inspecteurs controleren:
 * Uit de “Beschikbaarheid” tabel de datums nagaan van een inspecteur wanneer het mogelijk is.
