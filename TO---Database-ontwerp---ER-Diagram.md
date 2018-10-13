@@ -67,7 +67,7 @@ Rapportage verwerken:
 ***
 Bedrijfsdata compileren: 
 * inspecteurInspectieLijst → InspectieID's (Veld)
-* InspectieID's met status "geannulleerd" van (datum) t/m (datum) in InspecteurInspectieLijst + Inspectie + Status (Tabellen)
+* InspecteurInspectieLijst, Inspectie, Status → InspectieID's met status "geannulleerd" (Veld)
 * Klant aanmaakdatum (Veld)
 * InspecteurID's in InspecteurInspectieLijst (Tabel)
 * Vragenlijst → versie (Veld)
