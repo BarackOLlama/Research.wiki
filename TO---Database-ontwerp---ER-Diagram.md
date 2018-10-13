@@ -65,11 +65,10 @@ Rapportage verwerken:
 
 
 Bedrijfsdata compileren: 
-* 
-InspectieID's van (datum) t/m (datum) in inspecteurInspectieLijst (Tabel) 
-InspectieID's met status "geannulleerd" van (datum) t/m (datum) in InspecteurInspectieLijst + Inspectie + Status (Tabellen)
-Klant aanmaakdatum van (datum) t/m (datum)
-InspecteurID's in InspecteurInspectieLijst (Tabel)
+* InspectieID's van (datum) t/m (datum) in inspecteurInspectieLijst (Tabel) 
+* InspectieID's met status "geannulleerd" van (datum) t/m (datum) in InspecteurInspectieLijst + Inspectie + Status (Tabellen)
+* Klant aanmaakdatum van (datum) t/m (datum)
+* InspecteurID's in InspecteurInspectieLijst (Tabel)
 
 
 Aantal ingezette inspecteurs
