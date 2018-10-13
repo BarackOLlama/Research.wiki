@@ -9,7 +9,7 @@ Bij het uitvoeren van de acceptatietest wordt er vanuit gegaan dat applicatie is
 
 ***
 
-**Titel:** Klant aanmaken (1) \
+**Titel:** Klant aanmaken \
 **Beschrijving:** Probeer een klant aan te maken met de volgende stappen \
 **Stappenplan:** (Real life test)
 * Navigeer naar klantenlijst
@@ -42,7 +42,7 @@ Bij het uitvoeren van de acceptatietest wordt er vanuit gegaan dat applicatie is
 ***
 
 
-**Titel:** Klantgegevens wijzigen (14) \
+**Titel:** Klantgegevens wijzigen \
 **Beschrijving:** probeer de klantgegevens te wijzigen met de volgende stappen / probeer de naam te wijzigen. \
 **Stappenplan:**
 * Navigeer naar klantenlijst
@@ -62,7 +62,7 @@ Bij het uitvoeren van de acceptatietest wordt er vanuit gegaan dat applicatie is
 ***
 
 
-**Titel:** Offerte opstellen (2) \
+**Titel:** Offerte opstellen \
 **Beschrijving:** probeer een plan aan te maken met de volgende stappen \
 **Stappenplan:**
 * Druk op de offerte opstellen knop
@@ -82,7 +82,7 @@ Bij het uitvoeren van de acceptatietest wordt er vanuit gegaan dat applicatie is
 ***
 
 
-**Titel:** Klantgegevens opzoeken (3) \
+**Titel:** Klantgegevens opzoeken \
 **Beschrijving:** Probeer een klant op te zoeken met de volgende stappen \
 **Stappenplan:**
 * Ga naar de “Klant zoeken” pagina
@@ -98,7 +98,7 @@ Bij het uitvoeren van de acceptatietest wordt er vanuit gegaan dat applicatie is
 ***
 
 
-**Titel:** Vragenlijst opstellen (4) \
+**Titel:** Vragenlijst opstellen \
 **Beschrijving:** probeer een vragenlijst op te stellen met de volgende stappen \
 **Stappenplan:**
 * Druk op de ‘Vragenlijst opstellen’ knop.
@@ -128,7 +128,7 @@ Bij het uitvoeren van de acceptatietest wordt er vanuit gegaan dat applicatie is
 ***
 
 
-**Titel:** Beschikbaarheid inspecteurs controleren (5) \
+**Titel:** Beschikbaarheid inspecteurs controleren \
 **Beschrijving:** Probeer de beschikbaarheid te controleren door de volgende stappen uit te voeren. \
 **Stappenplan:**
 * Kies op het hoofdscherm de optie “Nieuwe inspectie”.
@@ -143,7 +143,7 @@ Bij het uitvoeren van de acceptatietest wordt er vanuit gegaan dat applicatie is
 ***
 
 
-**Titel:** Inspectie inplannen (6) \
+**Titel:** Inspectie inplannen \
 **Beschrijving:** probeer de inspectie in te plannen met de volgende stappen \
 **Stappenplan:**
 * Kies op het hoofdscherm de optie “Nieuwe inspectie”.
@@ -162,8 +162,28 @@ Bij het uitvoeren van de acceptatietest wordt er vanuit gegaan dat applicatie is
 
 ***
 
+
+**Titel:** Inspectie zoeken \
+**Beschrijving:** probeer de inspectie op te zoeken met de volgende stappen \
+**Stappenplan:**
+* 
+* 
+* 
+* 
+* 
+
+**Verwachte resultaat:** Inspectie is gevonden \
+**Testdata:**
+* 
+* 
+* 
+* 
+
+
+***
+
     
-**Titel:** Inspectie annuleren (13) \
+**Titel:** Inspectie annuleren \
 **Beschrijving:** probeer een inspectie te annuleren met de volgende stappen \
 **Stappenplan:**
 * Navigeer naar de planning pagina
@@ -178,7 +198,7 @@ Bij het uitvoeren van de acceptatietest wordt er vanuit gegaan dat applicatie is
 ***
 
 
-**Titel:** Vragenlijst ophalen (7) \
+**Titel:** Vragenlijst ophalen \
 **Beschrijving:** probeer de vragenlijst op te halen met de volgende stappen \
 **Stappenplan:**
 * Navigeer naar de “vragenlijst ophalen” pagina
@@ -215,7 +235,7 @@ Benoem hier de geüploade foto’s:
 ***
 
 
-**Titel:** Vragenlijst wijzigen (8) \
+**Titel:** Vragenlijst wijzigen \
 **Beschrijving:** probeer de vragenlijst te wijzigen met de volgende stappen \
 **Stappenplan:**
 * Navigeer naar de “Vragenlijst opstellen of wijzigen” pagina
@@ -231,7 +251,7 @@ Benoem hier de geüploade foto’s:
 ***
 
 
-**Titel:** Vragenlijst invullen (9) \
+**Titel:** Vragenlijst invullen \
 **Beschrijving:** probeer de vragenlijst in te vullen door de volgende stappen uit te voeren \
 **Stappenplan:**
 * Haal vragenlijst op (7)
@@ -249,7 +269,7 @@ Benoem hier de geüploade foto’s:
 ***
 
 
-**Titel:** Rapportage verwerken (10) \
+**Titel:** Rapportage verwerken \
 **Beschrijving:** probeer het rapport te verwerken door de volgende stappen uit te voeren \
 **Stappenplan:**
 * Selecteer ‘rapportage’ 
@@ -264,7 +284,7 @@ Benoem hier de geüploade foto’s:
 ***
 
 
-**Titel:** Bedrijfsdata compileren (12) \
+**Titel:** Bedrijfsdata compileren \
 **Beschrijving:** probeer de bedrijfsdata te compileren in de volgende stappen  \
 **Stappenplan:**
 * Selecteer ‘bedrijfsdata compileren’ 
