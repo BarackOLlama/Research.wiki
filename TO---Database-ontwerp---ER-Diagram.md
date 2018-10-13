@@ -1,5 +1,5 @@
 ## ER Diagram
-![https://i.imgur.com/lscNNG2.png](https://i.imgur.com/lscNNG2.png)
+![](https://puu.sh/BKnMJ.png)
 
 ## Relevante onderdelen per product use case
 **Note:**
@@ -33,12 +33,12 @@ Inspectie zoeken:
 **of**
 * Evenement → naam (Veld)
 * Inspectie → datum (Veld)
-* Inspecteur wijzigen:
 
+Inspecteur wijzigen:
+* Alle velden van Inspectie (Tabel)
 
 Inspecteur toevoegen:
-* 
-
+* Alle velden van Inspectie (Tabel)
 
 Beschikbaarheid inspecteurs controleren:
 * Uit de “Beschikbaarheid” tabel de datums nagaan van een inspecteur wanneer het mogelijk is.
@@ -63,11 +63,22 @@ Vragenlijst invullen:
 Rapportage verwerken:
 * Alle velden van Rapportage (Tabel)
 
-Sollicitant informeren: 
-* 
 
 Bedrijfsdata compileren: 
 * 
+InspectieID's van (datum) t/m (datum) in inspecteurInspectieLijst (Tabel) 
+InspectieID's met status "geannulleerd" van (datum) t/m (datum) in InspecteurInspectieLijst + Inspectie + Status (Tabellen)
+Klant aanmaakdatum van (datum) t/m (datum)
+InspecteurID's in InspecteurInspectieLijst (Tabel)
+
+
+Aantal ingezette inspecteurs
+Aantal niet-ingezette inspecteurs
+Verschil tussen meest- en minst-ingezette inspecteur
+Aantal wijzigingen gesuggereerd in relatie tot aantal vragen per inspectie
+Aantal gewijzigde vragenlijsten
+Aantal afgelegde kilometers van inspecteurs
+
 
 Plan opstellen:
 * (Offertes via inspectie), Voorkeuren
