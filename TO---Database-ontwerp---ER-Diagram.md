@@ -30,9 +30,10 @@ Inspectie annuleren:
 
 Inspectie zoeken:
 * Inspectie → inspectienr (Veld)
+
 **of**
 * Evenement → naam (Veld)
-* Inspectie → datum (Veld)
+* Inspectie → datum (Veld)
 
 Inspecteur wijzigen:
 * Alle velden van Inspectie (Tabel)
@@ -50,6 +51,7 @@ Vragenlijst opstellen:
 
 Vragenlijst ophalen:
 * Vragenlijst → vragenlijstnr (Veld)
+
 **of**
 * Vragenlijst → inspectienr (Veld)
 
