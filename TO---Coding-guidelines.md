@@ -37,16 +37,16 @@ Ieder Teamlid dient zicht te houden aan de volgende guidelines omtrent de format
 * Een switch statement dient op de volgende manier gestructureerd te zijn:
 (Het gebruik van een default-statement is echter wel altijd optioneel.)
 
-`switch (variabele) 
-{
-case condition1:
-       //code
-       break;`
-case condition2:
-       //code
-       break;
-default:
-       //code
-       break;
-}`
+`switch (variabele) `
+`{`
+`case condition1:`
+       `//code`
+       `break;``
+`case condition2:`
+       `//code`
+       `break;`
+`default:`
+       `//code`
+       `break;`
+`}`
 
