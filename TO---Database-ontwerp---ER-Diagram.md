@@ -66,12 +66,15 @@ Rapportage verwerken:
 * Alle velden van Rapportage (Tabel)
 ***
 Bedrijfsdata compileren: 
-* InspectieID's van (datum) t/m (datum) in inspecteurInspectieLijst (Tabel) 
+* inspecteurInspectieLijst → InspectieID's (Veld)
 * InspectieID's met status "geannulleerd" van (datum) t/m (datum) in InspecteurInspectieLijst + Inspectie + Status (Tabellen)
-* Klant aanmaakdatum van (datum) t/m (datum)
+* Klant aanmaakdatum (Veld)
 * InspecteurID's in InspecteurInspectieLijst (Tabel)
+* Vragenlijst → versie (Veld)
+* Inspecteur → adres, postcode (Veld), voor de afstand bepaling
 
 ***
 
 Plan opstellen:
-* (Offertes via inspectie), Voorkeuren
+* Alle velden van Klant (Tabel)
+* Alle velden van Evenement (Tabel)
