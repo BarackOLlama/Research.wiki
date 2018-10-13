@@ -217,6 +217,62 @@ Resultaat:\
 	Het systeem bevat de gewijzigde gegevens over de klant
 
 
+### Inspecteur toevoegen
+PUC nr: 15\
+Trigger: Inspecteurgegevens\
+Preconditie: Inspecteur met identieke gegevens bestaat niet\
+Actor: Operationeel medewerker\
+Stapsgewijze beschrijving (scenario):\
+15.1 Operationeel medewerker opent het lijst met inspecteurs.\
+15.2 Operationeel medewerker klikt op het Inspecteur toevoegen knop.\
+15.3 Operationeel medewerker voert de inspecteurs persoonlijke gegevens in, zoals naam, adresgegevens, telefoonnummer, etc.\
+15.4 Operationeel medewerker klikt op het Toevoeging opslaan knop.
+
+Resultaat:\
+	Het systeem toont een melding dat de inspecteur is toegevoegd
+
+
+### Inspecteur opzoeken
+PUC nr: 16\
+Trigger:\
+Preconditie: Minstens één inspecteur staat opgeslagen de database\
+Actor: Operationele medewerker\
+Stapsgewijze beschrijving (scenario):\
+16.1 Operationele medewerker opent de lijst van inspecteurs.\
+16.2 Operationele medewerker voert de gezochte inspecteur in bij de zoekfunctie.
+
+Resultaat:\
+	Het systeem weergeeft de gezochte inspecteur
+
+
+### Inspecteurgegevens wijzigen
+PUC nr: 17\
+Trigger: Nieuwe inspecteurs gegevens ontvangen\
+Preconditie: Minstens één inspecteur staat opgeslagen in de database\
+Actor: Operationele medewerker\
+Stapsgewijze beschrijving (scenario):\
+17.1 Volg PUC nr 16, Inspecteur opzoeken.\
+17.2 Operationele medewerker selecteert / wijzigt de benodigde gegevens van de inspecteur\
+17.3 Operationele medewerker slaat de nieuwe gegevens op.
+
+Resultaat:\
+	Het systeem toont welke gegevens van de inspecteur zijn gewijzigd
+
+
+### Contactpersoonsgegevens wijzigen
+PUC nr: 18\
+Trigger: Nieuwe contactpersoongegevens zijn binnengekomen\
+Preconditie: Minstens één contactpersoon staat opgeslagen in de database\
+Actor: Manager\
+Stapsgewijze beschrijving (scenario):\
+18.1 Manager zoekt contactgegevens op.\
+18.2 Manager selecteert / wijzigt de benodigde gegevens.\
+18.3 Manager slaat de wijzigingen op.
+
+Resultaat:\
+	Het systeem weergeeft de aangepaste gegevens van de contactpersoon
+
+
 ***
 
 ### **Traceability matrix**
