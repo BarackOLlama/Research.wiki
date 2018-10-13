@@ -9,7 +9,7 @@ BitHopper behoudt zich het recht voor ten alle tijden aanpassingen te maken aan 
 
 **Datum**: De datum en tijd waarop de aanpassingen doorgevoerd zijn volgens het format dd-mm-jjjj.
 
-**Naam Bewerker(s)**: De voor- en achternaam/achternamen van het teamlid dat de aanpassingen doorgevoerd heeft.
+**Naam Bewerker(s):** De voor- en achternaam/achternamen van het teamlid dat de aanpassingen doorgevoerd heeft.
 
 **Updates:** Zo uitgebreid mogelijke, compact geformuleerde opsomming van alle aanpassingen die doorgevoerd zijn.
 
