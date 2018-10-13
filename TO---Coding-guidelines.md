@@ -37,7 +37,8 @@ Ieder Teamlid dient zicht te houden aan de volgende guidelines omtrent de format
 * Een switch statement dient op de volgende manier gestructureerd te zijn:
 (Het gebruik van een default-statement is echter wel altijd optioneel.)
 
-```switch (variabele)
+```c#
+switch (variabele)
 {
 case condition1:
        //code
@@ -48,5 +49,21 @@ case condition2:
 default:
        //code
        break;
-}```
+}
+```
 
+* Een if statement dient op de volgende manier gestructureerd te zijn:
+
+```c#
+If (conditie)
+{
+//code
+}
+```
+
+* Indien de code slechts één regel bevat:
+
+```c#
+If (conditie)
+//code
+```
