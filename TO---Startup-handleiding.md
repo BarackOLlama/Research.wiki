@@ -23,4 +23,4 @@ De ontwikkelaar moet de volgende stappen doorlopen,
 Web applicatie solution, applicatie solution, domain, data storage
 
 ### Welke packages installeren?
-Mvvm Light, Entity Framework, nUnit?, Git?
+MVVMLight, Entity Framework, NUnit
