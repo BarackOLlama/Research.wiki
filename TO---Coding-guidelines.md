@@ -34,36 +34,78 @@ Een aanpassing sessie komt ten einde wanneer er langer dan vijftien minuten niet
 ## Code formatting
 Ieder Teamlid dient zicht te houden aan de volgende guidelines omtrent de formatting van code:
 
-* Een switch statement dient op de volgende manier gestructureerd te zijn:
+* Switch statement:
 (Het gebruik van een default-statement is echter wel altijd optioneel.)
 
 ```c#
 switch (variabele)
 {
 case condition1:
-       //code
-       break;
+    //code
+    break;
 case condition2:
-       //code
-       break;
+    //code
+    break;
 default:
-       //code
-       break;
+    //code
+    break;
 }
 ```
 
-* Een if statement dient op de volgende manier gestructureerd te zijn:
+* If statement:
 
 ```c#
-If (conditie)
+if (conditie)
 {
-//code
+    //code
 }
 ```
 
 * Indien de code slechts één regel bevat:
 
 ```c#
-If (conditie)
-//code
+if (conditie)
+    //code
 ```
+
+* For loop
+
+```c#
+for(type variabele = value; conditie; iteratie)
+{
+    //code
+}
+```
+
+* Foreach loop
+
+```c#
+foreach(type variabele in collectie)
+{
+    //code
+}
+```
+
+* While loop
+
+```c#
+while(conditie)
+{
+    //code
+}
+```
+
+## GitHub Gebruik
+
+* Commentaar etc. dient altijd in cohesief, correct Engels geschreven te zijn. Het gebruik van leestekens is hierbij inbegrepen.
+* Elk stuk functionaliteit dient enkel gebouwd te worden in een eigen branche die gebaseerd is op de ‘development’ branch.
+* Het is toegestaan, maar niet aangeraden om code te committen die zich niet in een functionele toestand bevindt.
+* Een commit dient altijd van een titel en cohesief, beschrijvend commentaar voorzien te zijn.
+* Het is niet toegestaan een pull-request te openen als de gebouwde functionaliteit in de bijbehorende branche niet functioneel is.
+* Een pull-request dient niet langer dan 24 uur open te staan.
+* Een pull-request dient niet zomaar geaccepteerd te worden zonder dat de gebouwde functionaliteit door een ander teamlid gereviewed is.
+* Een pull-request dient enkel geaccepteerd te worden indien de gebouwde functionaliteit functioneel is.
+* Een pull-request dient niet zonder opgave van reden te worden geweigerd.
+* Een geweigerd pull-request dient niet zomaar heropend te worden zonder dat de vereiste aanpassingen verricht zijn.
+* Een pull-request mag enkel geopend worden wanneer er geen merge conflicten meer zijn.
+* Merges naar de master branch dienen enkel uitgevoerd te worden door de configuratiebeheerder.
