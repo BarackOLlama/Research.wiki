@@ -2,7 +2,7 @@
 
 De ontwikkelaar moet de volgende stappen doorlopen, 
 
-* Maak een Github account aan voor het geval dat nog niet gedaan is.
+* Maak een Github account aan indien dat nog niet gedaan is.
 * Join het team van de Github, Google Drive en andere relevante groepen.
 * Lees de README.txt van Github om de regels van de groep na te gaan. In de Wiki staan alle gemaakte documenten in opgeslagen.
 * Clone het Github repository en open het bestand in Visual Studio.
