@@ -62,10 +62,10 @@ Bij het uitvoeren van de acceptatietest wordt er vanuit gegaan dat applicatie is
 ***
 
 
-**Titel:** Plan opstellen (2) \
+**Titel:** Offerte opstellen (2) \
 **Beschrijving:** probeer een plan aan te maken met de volgende stappen \
 **Stappenplan:**
-* Druk op de inspectie inplannen knop
+* Druk op de offerte opstellen knop
 * Selecteer {klant}
 * Voer afspraak met klant in
 * Voer een locatie in
