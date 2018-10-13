@@ -26,7 +26,6 @@ Inspectie inplannen:
 ***
 Inspectie annuleren:
 * Alle velden van inspectie (Tabel)
-* Inspectie moet wel bestaan in de database om dit mogelijk te maken
 ***
 Inspectie zoeken:
 * Inspectie → inspectienr (Veld)
