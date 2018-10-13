@@ -14,10 +14,10 @@ De ontwikkelaar moet de volgende stappen doorlopen,
 * Download de extensies MvvM Light en Entity Framework voor de locatie van viewmodels en databaseconnectie in de solution explorer.
 
 ### Hoe moet hij de database configureren?
-Ga naar https://avanshogeschool.onthehub.com/WebStore/ProductSearchOfferingList.aspx?srch=SQL+Server+2017+Standard en download SQL Server 2017 Standard. 
-Volg http://webdictaat.aii.avans.nl/dictaten/Prog5/#/SQLServer en volg de stappen onder “SQL Server installatie”.
-Download de Management Studio van SQL Server met dezelfde installatie wizard als die van SQL Server. Kies “Install Server Management Tools” onder Installation.
-Maak een SQL Server Database Project aan om een database te ontwikkelen en te publiceren in het publiek.
+* Ga naar https://avanshogeschool.onthehub.com/WebStore/ProductSearchOfferingList.aspx?srch=SQL+Server+2017+Standard en download SQL Server 2017 Standard. 
+* Volg http://webdictaat.aii.avans.nl/dictaten/Prog5/#/SQLServer en volg de stappen onder “SQL Server installatie”.
+* Download de Management Studio van SQL Server met dezelfde installatie wizard als die van SQL Server. Kies “Install Server Management Tools” onder Installation.
+* Maak een SQL Server Database Project aan om een database te ontwikkelen en te publiceren in het publiek.
 
 ### Welke solutions moet hij downloaden?
 Web applicatie solution, applicatie solution, domain, data storage
