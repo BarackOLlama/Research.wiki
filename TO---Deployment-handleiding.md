@@ -1,13 +1,10 @@
-Wat moet er gebeuren om jullie product te deployen naar een productie omgeving?
-https://docs.microsoft.com/en-us/aspnet/web-forms/overview/deployment/visual-studio-web-deployment/deploying-to-production ?
-
 De huidige versie van deze handleiding is voor bepaalde details nog abstract, deze details zullen in de loop van het project waar nodig nog aangevuld worden.
 
 In deze handleiding zullen de volgende onderdelen van het project behandeld worden:
-Desktop client 
-Database server
-Rest API
-Web App 
+* Desktop client 
+* Database server
+* Rest API
+* Web App 
 
 ### Desktop client
 De desktop client is de applicatie op de computer waar de operationele medewerkers van Festispec in zullen werken. In tegenstelling tot de Web App, waar alleen de inspecteurs mee zullen werken.
@@ -32,11 +29,11 @@ Mocht de Web App gescheiden zijn van de Rest API als een los component, zal deze
 
 ### Volgorde 
 De chronologische manier van deployen zal als volgt moeten verlopen:
-De database server
-De desktop applicatie
-De Rest API
-De Web App
-Drie en vier is mogelijk gecombineerd.
+1. De database server
+2. De desktop applicatie
+3. De Rest API
+4. De Web App
+5. Drie en vier is mogelijk gecombineerd.
 
 ### Afronden
 Na deze stappen kan de systeembeheerder of een operationele medewerker de volgende gegevens in gaan voeren:
