@@ -166,18 +166,18 @@ Bij het uitvoeren van de acceptatietest wordt er vanuit gegaan dat applicatie is
 **Titel:** Inspectie zoeken \
 **Beschrijving:** probeer de inspectie op te zoeken met de volgende stappen \
 **Stappenplan:**
-* 
-* 
-* 
-* 
-* 
+* 1
+* 2
+* 3
+* 4
+* 5
 
 **Verwachte resultaat:** Inspectie is gevonden \
 **Testdata:**
-* 
-* 
-* 
-* 
+* x
+* x
+* x
+* x
 
 
 ***
