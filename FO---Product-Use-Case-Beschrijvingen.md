@@ -272,6 +272,19 @@ Stapsgewijze beschrijving (scenario):\
 Resultaat:\
 	Het systeem weergeeft de aangepaste gegevens van de contactpersoon
 
+### Inspectie opzoeken
+PUC nr: 19\
+Trigger: Evenementnaam\
+Preconditie: Minstens één inspectie staat opgeslagen in de database\
+Actor: Operationele medewerker\
+Stapsgewijze beschrijving (scenario):\
+19.1 Operationele medewerker opent de lijst van de inspectie.\
+19.2 Operationele medewerker filtert de zoekkeuze.\
+19.3 Operationele medewerker zoekt inspecties op.
+
+Resultaat:\
+Het systeem weergeeft de juiste inspectie
+
 
 ***
 
