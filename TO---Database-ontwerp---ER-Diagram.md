@@ -14,10 +14,10 @@ Klantgegevens opzoeken:
 * Klant →  naam (Veld)
 ***
 Klantgegevens wijzigen:
-* Alle velden van Klant (Tabel)
+* Alle velden die gewijzigd moet worden van Klant (Tabel)
 ***
 Contactpersoongegevens wijzigen:
-* Alle velden van Contactpersoon (Tabel)
+* Alle velden die gewijzigd moet worden  van Contactpersoon (Tabel)
 ***
 Inspectie inplannen:
 * Alle velden van Inspectie (Tabel)
@@ -56,7 +56,7 @@ Vragenlijst ophalen:
 * Vragenlijst → inspectienr (Veld)
 ***
 Vragenlijst wijzigen:
-* Alle velden van Vragenlijst (Tabel)
+* Alle velden die gewijzigd moet worden van Vragenlijst (Tabel)
 ***
 Vragenlijst invullen:
 * Alle velden van Vraag (Tabel)
