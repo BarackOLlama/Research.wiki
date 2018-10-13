@@ -76,5 +76,6 @@ Bedrijfsdata compileren:
 ***
 
 Offerte opstellen:
+* Alle velden van Offerte (Tabel)
 * Alle velden van Klant (Tabel)
 * Alle velden van Evenement (Tabel)
