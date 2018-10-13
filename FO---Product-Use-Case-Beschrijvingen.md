@@ -234,7 +234,7 @@ Resultaat:\
 
 ### Inspecteur opzoeken
 PUC nr: 16\
-Trigger:\
+Trigger: \
 Preconditie: Minstens één inspecteur staat opgeslagen de database\
 Actor: Operationele medewerker\
 Stapsgewijze beschrijving (scenario):\
