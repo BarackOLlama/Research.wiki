@@ -128,6 +128,66 @@ Bij het uitvoeren van de acceptatietest wordt er vanuit gegaan dat applicatie is
 ***
 
 
+**Titel:** Inspecteur toevoegen \
+**Beschrijving:** probeer de inspecteur te toevoegen met de volgende stappen \
+**Stappenplan:**
+* 1
+* 2
+* 3
+* 4
+* 5
+
+**Verwachte resultaat:** Inspecteur is toegevoegd \
+**Testdata:**
+* x
+* x
+* x
+* x
+
+
+***
+
+
+**Titel:** Inspecteur wijzigen \
+**Beschrijving:** probeer de inspecteur te wijzigen met de volgende stappen \
+**Stappenplan:**
+* 1
+* 2
+* 3
+* 4
+* 5
+
+**Verwachte resultaat:** Inspecteur is gewijzigd \
+**Testdata:**
+* x
+* x
+* x
+* x
+
+
+***
+
+
+**Titel:** Inspecteur zoeken \
+**Beschrijving:** probeer de inspecteur te zoeken met de volgende stappen \
+**Stappenplan:**
+* 1
+* 2
+* 3
+* 4
+* 5
+
+**Verwachte resultaat:** Inspecteur is gevonden \
+**Testdata:**
+* x
+* x
+* x
+* x
+
+
+***
+
+
 **Titel:** Beschikbaarheid inspecteurs controleren \
 **Beschrijving:** Probeer de beschikbaarheid te controleren door de volgende stappen uit te voeren. \
 **Stappenplan:**
