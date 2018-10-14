@@ -131,18 +131,14 @@ Bij het uitvoeren van de acceptatietest wordt er vanuit gegaan dat applicatie is
 **Titel:** Inspecteur toevoegen \
 **Beschrijving:** probeer de inspecteur te toevoegen met de volgende stappen \
 **Stappenplan:**
-* 1
-* 2
-* 3
-* 4
-* 5
+* Ga naar de pagina 'Inspecteurs'
+* Klik op de knop Inspecteur toevoegen
+* Vul {inspecteur} gegevens in.
+* Klik op de Inspecteur toevoegen knop
 
 **Verwachte resultaat:** Inspecteur is toegevoegd \
 **Testdata:**
-* x
-* x
-* x
-* x
+* Inspecteur: Klaudia Havik
 
 
 ***
@@ -151,18 +147,14 @@ Bij het uitvoeren van de acceptatietest wordt er vanuit gegaan dat applicatie is
 **Titel:** Inspecteur wijzigen \
 **Beschrijving:** probeer de inspecteur te wijzigen met de volgende stappen \
 **Stappenplan:**
-* 1
-* 2
-* 3
-* 4
-* 5
+* Selecteer inspecteur uit de lijst van inspecteurs
+* Klik op de 'wijzigen' knop
+* Verander adres naar {Adres}
+* Klik op opslaan
 
 **Verwachte resultaat:** Inspecteur is gewijzigd \
 **Testdata:**
-* x
-* x
-* x
-* x
+* Adres: Van Peltlaan 178, 6533 ZE, Nijmegen
 
 
 ***
@@ -171,18 +163,13 @@ Bij het uitvoeren van de acceptatietest wordt er vanuit gegaan dat applicatie is
 **Titel:** Inspecteur zoeken \
 **Beschrijving:** probeer de inspecteur te zoeken met de volgende stappen \
 **Stappenplan:**
-* 1
-* 2
-* 3
-* 4
-* 5
+* Ga naar de pagina 'Inspecteurs'
+* Zoek op de {naam} van de inspecteur
+* Kies de goede inspecteur uit de zoek resultaten
 
 **Verwachte resultaat:** Inspecteur is gevonden \
 **Testdata:**
-* x
-* x
-* x
-* x
+* naam: Klaudia Havik
 
 
 ***
@@ -226,18 +213,15 @@ Bij het uitvoeren van de acceptatietest wordt er vanuit gegaan dat applicatie is
 **Titel:** Inspectie zoeken \
 **Beschrijving:** probeer de inspectie op te zoeken met de volgende stappen \
 **Stappenplan:**
-* 1
-* 2
-* 3
-* 4
-* 5
+* Ga naar de pagina 'Inspecties'
+* Klik op de zoeken knop
+* Vul {zoekgegevens} in
+* Selecteer het gewenste resultaat uit de zoekresultaten
 
 **Verwachte resultaat:** Inspectie is gevonden \
 **Testdata:**
-* x
-* x
-* x
-* x
+* Zoekgegevens: 
+* Datum: 14-10-2018
 
 
 ***
@@ -370,18 +354,15 @@ Benoem hier de geüploade foto’s:
 **Titel:** Contactpersoongegevens wijzigen \
 **Beschrijving:** probeer de contactgegevens te wijzigen met de volgende stappen \
 **Stappenplan:**
-* 1
-* 2
-* 3
-* 4
-* 5
+* Na naar de pagina van {bedrijf}
+* Klik op de knop 'Contactpersoongegevens wijzigen'
+* Verander 'Tel. nr.' naar {Tel. nr.}
+* Klik op opslaan
 
 **Verwachte resultaat:** Contactgegevens zijn gewijzigd \
 **Testdata:**
-* x
-* x
-* x
-* x
+* Bedrijf: Warephas
+* Tel. nr.: +31 6 27325456
 
 
 ***
