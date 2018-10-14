@@ -40,6 +40,9 @@ Inspecteur wijzigen:
 Inspecteur toevoegen:
 * Alle velden van Inspecteur (Tabel)
 ***
+Inspecteur zoeken:
+* Alle velden van Inspecteur (Tabel), ligt eraan naar welke data specifiek gezocht wordt.
+***
 Beschikbaarheid inspecteurs controleren:
 * Uit de “Beschikbaarheid” tabel de datums nagaan van een inspecteur wanneer het mogelijk is.
 ***
