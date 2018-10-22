@@ -1,5 +1,5 @@
 ## ER Diagram
-![https://i.imgur.com/xjeWc7O.png](https://i.imgur.com/xjeWc7O.png)
+![https://i.imgur.com/sn0dpSK.png](https://i.imgur.com/sn0dpSK.png)
 
 ## Relevante onderdelen per product use case
 **Note:**
