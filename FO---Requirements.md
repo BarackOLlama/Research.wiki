@@ -1,1 +1,1 @@
-![](https://puu.sh/BDz2U.jpg)
+[https://i.imgur.com/tpNIxRF.png](https://i.imgur.com/tpNIxRF.png)
