@@ -31,19 +31,19 @@ Voor de verduidelijking zijn er schetsen gerealiseerd, deze zullen worden aangeh
 ![https://i.imgur.com/TByIe7u.png](https://i.imgur.com/TByIe7u.png)
 
 ## Evenement toevoegen/wijzigen
-!
+![https://i.imgur.com/2UwrsIC.png](https://i.imgur.com/2UwrsIC.png)
 
 ## Inspectie toevoegen/wijzigen
-!
+![https://i.imgur.com/x8JBVPa.png](https://i.imgur.com/x8JBVPa.png)
 
 ## Offerte toevoegen
-!
+![https://i.imgur.com/BBLTv62.png](https://i.imgur.com/BBLTv62.png)
 
 ## Vragen toevoegen/wijzigen
-!
+![https://i.imgur.com/7tRgjsx.png](https://i.imgur.com/7tRgjsx.png)
 
 ## Vraag toevoegen/wijzigen
-!
+![https://i.imgur.com/mE0zmr7.png](https://i.imgur.com/mE0zmr7.png)
 
 ## Rapport verwerken
-!
+![https://i.imgur.com/6pokHXL.png](https://i.imgur.com/6pokHXL.png)
