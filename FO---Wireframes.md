@@ -45,5 +45,5 @@ Voor de verduidelijking zijn er schetsen gerealiseerd, deze zullen worden aangeh
 ## Vraag toevoegen/wijzigen
 ![https://i.imgur.com/mE0zmr7.png](https://i.imgur.com/mE0zmr7.png)
 
-## Rapport verwerken
+## Rapportage verwerken
 ![https://i.imgur.com/6pokHXL.png](https://i.imgur.com/6pokHXL.png)
