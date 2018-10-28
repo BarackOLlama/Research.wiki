@@ -1,30 +1,49 @@
 Voor de verduidelijking zijn er schetsen gerealiseerd, deze zullen worden aangehouden bij het realiseren van de applicatie. 
 
+## Login
+![https://i.imgur.com/1nCHIgf.png](https://i.imgur.com/1nCHIgf.png)
 
-## **Klant aanmaken of wijzigen**
+## Home
+![https://i.imgur.com/29Sgtbp.png](https://i.imgur.com/29Sgtbp.png)
 
-![](https://puu.sh/BDz6k.jpg)
+## Klantbeheer
+![https://i.imgur.com/C1LH7JD.png](https://i.imgur.com/C1LH7JD.png)
 
-## **Vragenlijst invullen**
+## Inspectiebeheer
+![https://i.imgur.com/4nHjcKW.png](https://i.imgur.com/4nHjcKW.png)
 
-![](https://puu.sh/BDz7h.jpg)
+## Evenementbeheer
+![https://i.imgur.com/gto4Hni.png](https://i.imgur.com/gto4Hni.png)
 
-## **Lijst met inspecties**
+## Inspecteurbeheer
+![https://i.imgur.com/BBenmqx.png](https://i.imgur.com/BBenmqx.png)
 
-![](https://puu.sh/BDz8F.jpg)
+## Offertebeheer
+![https://i.imgur.com/r5BYlmH.png](https://i.imgur.com/r5BYlmH.png)
 
-## **Inspectie inplannen of aanpassen**
+## Vragenlijstbeheer
+![https://i.imgur.com/u71J1Ib.png](https://i.imgur.com/u71J1Ib.png)
 
-![](http://puu.sh/BDza9.jpg)
+## Gebruikersbeheer
+![https://i.imgur.com/5c1gkSf.png](https://i.imgur.com/5c1gkSf.png)
 
-## **Vragenlijst opstellen of wijzigen**
+## Klant toevoegen/wijzigen
+![https://i.imgur.com/TByIe7u.png](https://i.imgur.com/TByIe7u.png)
 
-![](https://puu.sh/BDzgb.jpg)
+## Evenement toevoegen/wijzigen
+!
 
-## **Klant zoeken**
+## Inspectie toevoegen/wijzigen
+!
 
-![](https://puu.sh/BDzhu.png)
+## Offerte toevoegen
+!
 
-## **Rapportages verwerken**
+## Vragen toevoegen/wijzigen
+!
 
-![](https://puu.sh/BDzj9.jpg)
+## Vraag toevoegen/wijzigen
+!
+
+## Rapport verwerken
+!
