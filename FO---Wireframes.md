@@ -43,7 +43,7 @@ Voor de verduidelijking zijn er schetsen gerealiseerd, deze zullen worden aangeh
 ![https://i.imgur.com/7tRgjsx.png](https://i.imgur.com/7tRgjsx.png)
 
 ## Vraag toevoegen/wijzigen
-![https://i.imgur.com/mE0zmr7.png](https://i.imgur.com/mE0zmr7.png)
+![https://puu.sh/BTA0R.png](https://puu.sh/BTA0R.png)
 
 ## Rapportage verwerken
 ![https://i.imgur.com/6pokHXL.png](https://i.imgur.com/6pokHXL.png)
