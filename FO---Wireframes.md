@@ -34,7 +34,11 @@ Voor de verduidelijking zijn er schetsen gerealiseerd, deze zullen worden aangeh
 ![https://i.imgur.com/2UwrsIC.png](https://i.imgur.com/2UwrsIC.png)
 
 ## Inspectie toevoegen/wijzigen
-![https://i.imgur.com/x8JBVPa.png](https://i.imgur.com/x8JBVPa.png)
+![https://puu.sh/BTAAQ.png](https://puu.sh/BTAAQ.png)
+
+## Inspecteur kiezen
+**(Deel van inspectie toevoegen/wijzigen)** \
+![https://puu.sh/BTAsI.png](https://puu.sh/BTAsI.png)
 
 ## Offerte toevoegen
 ![https://i.imgur.com/BBLTv62.png](https://i.imgur.com/BBLTv62.png)
