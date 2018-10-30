@@ -40,7 +40,7 @@ Voor de verduidelijking zijn er schetsen gerealiseerd, deze zullen worden aangeh
 ![https://i.imgur.com/BBLTv62.png](https://i.imgur.com/BBLTv62.png)
 
 ## Vragen toevoegen/wijzigen
-![https://i.imgur.com/7tRgjsx.png](https://i.imgur.com/7tRgjsx.png)
+![https://puu.sh/BTAhz.png](https://puu.sh/BTAhz.png)
 
 ## Vraag toevoegen/wijzigen
 ![https://puu.sh/BTA0R.png](https://puu.sh/BTA0R.png)
