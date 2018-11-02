@@ -50,4 +50,4 @@ Voor de verduidelijking zijn er schetsen gerealiseerd, deze zullen worden aangeh
 ![https://puu.sh/BTA0R.png](https://puu.sh/BTA0R.png)
 
 ## Rapportage verwerken
-![https://i.imgur.com/6pokHXL.png](https://i.imgur.com/6pokHXL.png)
+![https://puu.sh/BV0Ra.png](https://puu.sh/BV0Ra.png)
