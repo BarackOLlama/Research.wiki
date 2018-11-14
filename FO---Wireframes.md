@@ -51,3 +51,6 @@ Voor de verduidelijking zijn er schetsen gerealiseerd, deze zullen worden aangeh
 
 ## Rapportage verwerken
 ![https://puu.sh/BV0Ra.png](https://puu.sh/BV0Ra.png)
+
+## Kaart
+![puu.sh/C1DzX.jpg](puu.sh/C1DzX.jpg)
