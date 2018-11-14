@@ -53,4 +53,4 @@ Voor de verduidelijking zijn er schetsen gerealiseerd, deze zullen worden aangeh
 ![https://puu.sh/BV0Ra.png](https://puu.sh/BV0Ra.png)
 
 ## Kaart
-![puu.sh/C1DzX.jpg](puu.sh/C1DzX.jpg)
+![https://puu.sh/C1DzX.png](https://puu.sh/C1DzX.png)
