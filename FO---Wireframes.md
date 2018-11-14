@@ -55,11 +55,17 @@ Voor de verduidelijking zijn er schetsen gerealiseerd, deze zullen worden aangeh
 ## Kaart
 ![https://puu.sh/C1DzX.png](https://puu.sh/C1DzX.png)
 
-## Kaart
-![https://puu.sh/C1DzX.png](https://puu.sh/C1DzX.png)
+## (Web App) Home
+![https://i.imgur.com/hgAhZae.png](https://i.imgur.com/hgAhZae.png)
 
-## Kaart
-![https://puu.sh/C1DzX.png](https://puu.sh/C1DzX.png)
+## (Web App) Inspectie Informatie
+![https://i.imgur.com/pyAyXOQ.png](https://i.imgur.com/pyAyXOQ.png)
 
-## Kaart
-![https://puu.sh/C1DzX.png](https://puu.sh/C1DzX.png)
+## (Web App) Locatie van Evenement
+![https://i.imgur.com/jeYx1ld.png](https://i.imgur.com/jeYx1ld.png)
+
+## (Web App) Menu
+![https://i.imgur.com/ZmNo3Qr.png](https://i.imgur.com/ZmNo3Qr.png)
+
+## (Web App) Vragenlijst Invullen
+![https://i.imgur.com/ZDWmrPM.png](https://i.imgur.com/ZDWmrPM.png)
