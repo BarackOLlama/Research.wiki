@@ -38,7 +38,7 @@ Voor de verduidelijking zijn er schetsen gerealiseerd, deze zullen worden aangeh
 
 ## Inspecteur kiezen
 **(Deel van inspectie toevoegen/wijzigen)** \
-![https://puu.sh/BTAsI.png](https://puu.sh/BTAsI.png)
+![https://puu.sh/C1Dh8.png](https://puu.sh/C1Dh8.png)
 
 ## Offerte toevoegen
 ![https://i.imgur.com/BBLTv62.png](https://i.imgur.com/BBLTv62.png)
