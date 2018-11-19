@@ -24,8 +24,8 @@ Een aanpassing sessie komt ten einde wanneer er langer dan vijftien minuten niet
 * Een methode dient niet langer te zijn dan absoluut nodig om zijn enige taak succesvol uit te voeren. 
 * Een try-catch statement dient nooit een lege catch-branch te hebben. 
 * Waarnodig moeten klassen, instance variabelen en methoden voorzien te worden van functie definiërend commentaar. 
-* Alle code dient altijd in correct cohesief Engels geschreven te zijn. 
-* Commentaar dient altijd in correct cohesief Engels geschreven te zijn. Het correct gebruik van leestekens is ook onder dit reglement verplicht. 
+* Alle code dient altijd in correct consistent Engels geschreven te zijn. 
+* Commentaar dient altijd in correct consistent Engels geschreven te zijn. Het correct gebruik van leestekens is ook onder dit reglement verplicht. 
 * Een klasse dient geen instance variabelen te hebben die niet gebruikt worden. 
 * Alle klasse-, property- en methodenamen dienen geschreven te worden in Pascal Casing waarbij de het eerste karakter van de naam uppercase is. 
 * Alle variabelenamen en fields dienen geschreven te worden in Camel Casing. 
@@ -97,10 +97,10 @@ while(conditie)
 
 ## GitHub Gebruik
 
-* Commentaar etc. dient altijd in cohesief, correct Engels geschreven te zijn. Het gebruik van leestekens is hierbij inbegrepen.
+* Commentaar etc. dient altijd in consistent, correct Engels geschreven te zijn. Het gebruik van leestekens is hierbij inbegrepen.
 * Elk stuk functionaliteit dient enkel gebouwd te worden in een eigen branche die gebaseerd is op de ‘development’ branch.
 * Het is toegestaan, maar niet aangeraden om code te committen die zich niet in een functionele toestand bevindt.
-* Een commit dient altijd van een titel en cohesief, beschrijvend commentaar voorzien te zijn.
+* Een commit dient altijd van een titel en consistent, beschrijvend commentaar voorzien te zijn.
 * Het is niet toegestaan een pull-request te openen als de gebouwde functionaliteit in de bijbehorende branche niet functioneel is.
 * Een pull-request dient niet langer dan 24 uur open te staan.
 * Een pull-request dient niet zomaar geaccepteerd te worden zonder dat de gebouwde functionaliteit door een ander teamlid gereviewed is.
